@@ -1,16 +1,65 @@
-# React + Vite
+# Weather API 🌍
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Experience weather like never before! A modern, interactive web application featuring real-time weather intelligence, dynamic 3D visualizations, and an immersive user interface.
 
-Currently, two official plugins are available:
+## ✨ Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- **Real-Time Data**: Get accurate and up-to-date weather information.
+- **3D Cinematic Earth**: Interactive 3D globe powered by `react-three-fiber` and Three.js.
+- **Atmospheric Effects**: Dynamic bloom and particle systems based on weather conditions.
+- **Smooth Animations**: High-performance, scroll-linked animations using Framer Motion.
+- **Beautiful UI**: Modern glassmorphism design with Tailwind CSS.
 
-## React Compiler
+## 🛠️ Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **Framework**: React + Vite
+- **Styling**: Tailwind CSS
+- **3D Rendering**: Three.js, `@react-three/fiber`, `@react-three/drei`
+- **Post-Processing**: `@react-three/postprocessing`
+- **Animations**: Framer Motion
+- **Icons**: Lucide React
 
-## Expanding the ESLint configuration
+## 🚀 Getting Started
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### Prerequisites
+
+- Node.js (v18 or higher recommended)
+- npm or yarn
+- OpenWeather API Key
+
+### Installation
+
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/ankitsharma-2005/weather-api.git
+   cd weather-api
+   ```
+
+2. Install dependencies:
+   ```bash
+   npm install
+   ```
+
+3. Configure Environment Variables:
+   Create a `.env` file in the root directory and add your OpenWeather API key:
+   ```env
+   VITE_OPENWEATHER_API_KEY=your_api_key_here
+   ```
+
+4. Start the development server:
+   ```bash
+   npm run dev
+   ```
+
+5. Build for production:
+   ```bash
+   npm run build
+   ```
+
+## 🤝 Contributing
+
+Contributions, issues and feature requests are welcome! Feel free to check the [issues page](https://github.com/ankitsharma-2005/weather-api/issues).
+
+## 📝 License
+
+This project is open-source and available under the MIT License.
